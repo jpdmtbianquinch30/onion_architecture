@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <RootNamespace>OnionArchitecture.Domain</RootNamespace>
+    <AssemblyName>OnionArchitecture.Domain</AssemblyName>
+  </PropertyGroup>
+
+  <!-- La couche Domain ne reference AUCUN package externe : c'est le coeur de l'oignon. -->
+
+</Project>
